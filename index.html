@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="David A.">
+    <title>Bear Ninja Hunter Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h2>Bear Ninja Hunter Game</h2>
+
+    <!-- Initial Instructions Section -->
+    <div id="instructions">
+        <p>Play against the computer!</p>
+
+        <ul id="rulesList">
+            <li>The Bear beats the Hunter.</li>
+            <li>The Hunter beats the Ninja.</li>
+            <li>And the Ninja beats the Bear.</li>
+        </ul>
+
+        <hr class="divider">
+
+        <div id="buttonRow">
+            <button id="bearBtn">Bear</button>
+            <button id="ninjaBtn">Ninja</button>
+            <button id="hunterBtn">Hunter</button>
+        </div>
+
+        <hr class="divider">
+    </div>
+
+    <!-- Results Box (hidden until a choice is made) -->
+    <div id="resultsBox" class="hidden">
+        <p id="playerChoice"></p>
+        <p id="computerChoice"></p>
+        <p id="winnerMessage"></p>
+    </div>
+
+    <!-- Win Counter (hidden until a game is played) -->
+    <div id="winCounter" class="hidden">
+        <p id="playerWinsText"></p>
+        <p id="computerWinsText"></p>
+    </div>
+
+    <!-- Play Again Button -->
+    <div id="playAgainSection" class="hidden">
+        <button id="playAgainBtn">Play Again?</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
